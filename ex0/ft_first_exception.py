@@ -7,7 +7,7 @@
 #   By: rarabeto <rarabeto@student.42.fr>            +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/05/12 09:59:25 by rarabeto            #+#    #+#            #
-#   Updated: 2026/05/12 11:08:08 by rarabeto           ###   ########.fr      #
+#   Updated: 2026/05/12 11:38:07 by rarabeto           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -24,8 +24,7 @@ def test_temperature() -> None:
             print(f"Temperature is now {value}°C\n")
         except ValueError as err:
             print(f"input data is '{value}'")
-            print("Caught input_temperature errror:"
-                  f"invalid literal for int() with base 10: {err}\n")
+            print(f"Caught input_temperature errror: {err}\n")
 
 
 if __name__ == "__main__":
